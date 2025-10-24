@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Add telegram clock script and workflow"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/telegram-clock.git
+git push -u origin main
